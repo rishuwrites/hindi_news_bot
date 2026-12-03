@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.co.uk/hindi/live/c5y4jm92zg0kt?at_medium=RSS&at_campaign=rss",
-  "title": "चक्रवात अक्वान का खतरा: आंध्र और ओडिशा में भारी बारिश का अलर्ट",
-  "topic": "cyclone-akvan-warning",
-  "at": "2026-11-19T01:45:22.561916",
-  "uploaded": true
- },
- {
   "link": "https://www.hindustantimes.com/india-news/malaysia-to-end-visa-free-entry-for-indians-from-january-1-2027-visa-applications-open-december-1-101795054503229.html",
   "title": "Malaysia Visa Rules: भारतीयों के लिए वीज़ा फ्री एंट्री ख़त्म",
   "topic": "malaysia_visa_rule",
@@ -557,6 +550,13 @@
   "title": "झारखंड में भीषण सड़क हादसा: रामगढ़ हाईवे पर 13 लोगों की मौत",
   "topic": "jharkhand ramgarh highway accident",
   "at": "2026-11-29T13:05:29.045481",
+  "uploaded": true
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeU54Smp3Z01IVF8wOFFtcEk5QXY5blFWVE9DZWdkSTVCazZ1ZGFabE1nMkJoejhiTlItZzlBamdQRlRrU0ZxZUtCbnU4TDNFVzNQZE1MYWRCV2VmTmVLcld4N0ZzY0ptYlRjZXlOdk9feTNMWGR4dVdXRER6bmJIY1N5QzBadEphV1F0NEh3TFJMallvZ0JDSzNRaVdwQ3VCYmFjaFQxVlBrWGdxOE9kMEJLQzg3aVlaX282c002WVJMZk1uX0JOV1B3bFFILUhqdnJkWHVuZmhRdkF0UGNwVzhQOVUtS2lxMUQ2b243S3VpNEJpOTdUSWNrUXM?oc=5",
+  "title": "परिसीमन बिल पर शरद पवार की पार्टी में बगावत, कई नेताओं के इस्तीफ़े",
+  "topic": "sharad pawar ncp resignation delimitation",
+  "at": "2026-12-03T01:33:28.140741",
   "uploaded": true
  }
 ]
