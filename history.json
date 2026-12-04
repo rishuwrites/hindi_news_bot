@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/cvwy0n0w97k1o?at_medium=RSS&at_campaign=rss",
-  "title": "पन्नू साज़िश केस: अमेरिका में निखिल गुप्ता को 19 साल की सज़ा",
-  "topic": "nikhil-gupta-sentencing",
-  "at": "2026-11-21T01:35:14.583415",
-  "uploaded": true
- },
- {
   "link": "https://www.hindustantimes.com/india-news/pm-modi-to-launch-projects-worth-34-470-crore-in-bihar-today-inaugurate-nitish-setu-101795226668168.html",
   "title": "PM Modi in Bihar: ₹34,470 करोड़ की सौगात, नीतीश सेतु का उद्घाटन",
   "topic": "pm_modi_bihar_projects",
@@ -557,6 +550,13 @@
   "title": "अरुणाचल प्रदेश सीमा: स्थानीय ग्रामीणों के दावों पर क्या है रिपोर्ट?",
   "topic": "arunachal border report",
   "at": "2026-12-04T11:13:29.370337",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.com/hindi/articles/c32l5v2zp9pno?at_medium=RSS&at_campaign=rss",
+  "title": "Shah Rukh Khan King Promotion: शाहरुख़ की 'किंग' का नया अंदाज़",
+  "topic": "srk-king-promotion",
+  "at": "2026-12-04T13:06:05.632901",
   "uploaded": true
  }
 ]
