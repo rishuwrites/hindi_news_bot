@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/crp3e1lpp51do?at_medium=RSS&at_campaign=rss",
-  "title": "Agniveer Scheme: अग्निवीरों को मिलेगी 2 साल की अतिरिक्त सेवा",
-  "topic": "agniveer-service-extension",
-  "at": "2026-11-20T11:09:06.335202",
-  "uploaded": true
- },
- {
   "link": "https://indianexpress.com/article/india/rajasthan-panchayat-election-results-congress-jaipur-bjp-setback-10971641/",
   "title": "Rajasthan Panchayat Election Results: राजस्थान में कांग्रेस की बड़ी जीत",
   "topic": "rajasthan-panchayat-elections",
@@ -557,6 +550,13 @@
   "title": "Starlink India Launch: Elon Musk की कंपनी भारत में सेवा देने को तैयार",
   "topic": "starlink-india-launch-ready",
   "at": "2026-12-04T08:15:17.511270",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.co.uk/hindi/live/cjp3v741k6yqt?at_medium=RSS&at_campaign=rss",
+  "title": "UP PCS Prelims 2026: इलाहाबाद हाई कोर्ट का बड़ा फैसला",
+  "topic": "up-pcs-exam-stay-refused",
+  "at": "2026-12-04T09:41:12.488920",
   "uploaded": true
  }
 ]
