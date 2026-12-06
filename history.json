@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/cwvg291kj857o?at_medium=RSS&at_campaign=rss",
-  "title": "पीएम मोदी की अपील के बाद गिरे सोने के दाम, जानिए क्या है नया रेट",
-  "topic": "gold-price-drop-pm-modi",
-  "at": "2026-11-22T13:06:22.355884",
-  "uploaded": true
- },
- {
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDNrUmdCbGtZRmVWNTlEdldZOHFJb1FQdUZOemhETjJiaWIxUHhLYnVqZHFoRkxiWWtxaEtqem96aWZlQ1NzQVVKcnVtZGNiV2JIVlFPQjBsUFlZNzZCNlhtTXpZM3F3VkdPcjkwdTZQZHBFNGZ0RGxYSXBiWjhuaVBLTUs2XzJCY1UybzVFd3RwWUtQNm4zVUxnbk9UdHlVVlp6RnVkOFpzWHlqeWlMMA?oc=5",
   "title": "Bisleri Water Unsafe: FSSAI ने लिया बड़ा एक्शन, बिसलेरी पर चलेगा केस",
   "topic": "bisleri fssai action",
@@ -557,6 +550,13 @@
   "title": "Vande Bharat Trains: 39 ट्रेनों में कैटरिंग सेवा अनिवार्य, नया फैसला",
   "topic": "vande bharat catering rules",
   "at": "2026-12-06T06:35:33.008571",
+  "uploaded": true
+ },
+ {
+  "link": "https://timesofindia.indiatimes.com/india/congress-cwc-to-meet-on-december-10-to-discuss-delimitation-india-bloc-rift/articleshow/136495661.cms",
+  "title": "INDIA गठबंधन में दरार: कांग्रेस ने 10 दिसंबर को बुलाई CWC की अहम बैठक",
+  "topic": "congress-cwc-meet-delimitation",
+  "at": "2026-12-06T08:06:30.400835",
   "uploaded": true
  }
 ]
