@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUHE3enYtTWU3VC1XNU41dW5UVUU2aG5vS3JzX2toNFhWMm9zUV9oRHNRYjhHaTV1QmRQeXhybDlRTVl6eDJxb3ZJSWhGSHBRYmEyUVRkdTRZWUlsZUFyWkljUDFzTTdMMTh3bFRpV2Y3ZHlBUEFSWEVSb1NWeUdLRld6c2JzcFBsdFdNWDJHODk1X1VQWnhabnBOdmc5Q0JoMjRKeS1RT2lEcnYtczBQNS1PbGRUQW83eTZkVjV5S0JaQ1ltN0VGdWlPbw?oc=5",
-  "title": "UP Election: सपा की पहली लिस्ट आते ही क्यों भड़की कांग्रेस?",
-  "topic": "up sp candidate list",
-  "at": "2026-11-25T04:36:33.214884",
-  "uploaded": true
- },
- {
   "link": "https://timesofindia.indiatimes.com/india/sc-refuses-interim-bail-to-umar-khalid-sharjeel-imam-asks-delhi-police-to-respond/articleshow/136150616.cms",
   "title": "दिल्ली दंगा मामला: उमर खालिद और शरजील इमाम की ज़मानत याचिका पर झटका",
   "topic": "umar khalid sharjeel imam bail",
@@ -557,6 +550,13 @@
   "title": "चेन्नई चिड़ियाघर से भागा बाघ 4 दिन बाद भी लापता, सड़कें बंद",
   "topic": "chennai tiger escape vandalur zoo",
   "at": "2026-12-08T08:10:23.986609",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.com/hindi/articles/c60mdjpredgdo?at_medium=RSS&at_campaign=rss",
+  "title": "स्पाइसजेट पर मंडराया बड़ा संकट: 6 दिनों के लिए रोकनी पड़ी उड़ानें",
+  "topic": "spicejet_aviation_crisis",
+  "at": "2026-12-08T09:43:16.268612",
   "uploaded": true
  }
 ]
