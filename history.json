@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/cqrlg4n67pr8o?at_medium=RSS&at_campaign=rss",
-  "title": "भारत में बने 33 नए अरबपति, संख्या पहुंची 211: UBS रिपोर्ट",
-  "topic": "ubs-billionaires-india-report",
-  "at": "2026-12-05T08:13:04.458249",
-  "uploaded": true
- },
- {
   "link": "https://timesofindia.indiatimes.com/india/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-all-33-crew-members-safe/articleshow/136475735.cms",
   "title": "UAE के पास भारतीय तेल टैंकर पर हमला: 33 नाविक सुरक्षित",
   "topic": "mt-desh-viraat-attack",
@@ -557,6 +550,13 @@
   "title": "चेन्नई में MRTS का मेट्रो में विलय: रेलवे बोर्ड की हरी झंडी",
   "topic": "chennai-mrts-metro-merger",
   "at": "2026-12-15T09:44:59.675676",
+  "uploaded": true
+ },
+ {
+  "link": "https://timesofindia.indiatimes.com/india/centre-to-send-teams-to-arunachal-for-mega-dam-talks-amid-china-concerns/articleshow/136754192.cms",
+  "title": "चीन के मेगा डैम का जवाब: अरुणाचल में भारत का बड़ा एक्शन प्लान",
+  "topic": "arunachal mega dam talks",
+  "at": "2026-12-15T11:15:33.973860",
   "uploaded": true
  }
 ]
