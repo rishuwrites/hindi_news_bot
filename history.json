@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/9000-crore-srinagar-satellite-township-set-to-change-city-skyline-with-liberal-building-laws/article71781742.ece",
-  "title": "श्रीनगर में बनेगी 9000 करोड़ की सैटेलाइट टाउनशिप",
-  "topic": "srinagar-satellite-township",
-  "at": "2026-12-06T03:08:56.238664",
-  "uploaded": true
- },
- {
   "link": "https://timesofindia.indiatimes.com/india/rs-40000-for-women-jobs-development-projects-akhileshs-pitch-for-2027-up-polls/articleshow/136492768.cms",
   "title": "UP Polls 2027: अखिलेश यादव का महिलाओं को ₹40,000 देने का वादा",
   "topic": "akhilesh-up-polls-promises",
@@ -557,6 +550,13 @@
   "title": "बंगाल खदान हादसा: आसनसोल में मृतकों की संख्या बढ़कर 18 हुई",
   "topic": "asansol-mine-accident",
   "at": "2026-12-16T04:38:54.067866",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.hindustantimes.com/india-news/up-government-moves-sc-against-hc-order-stripping-noida-dm-of-nsa-detention-powers-medha-roopam-101797401059120.html",
+  "title": "नोएडा DM की NSA शक्तियों पर विवाद: सुप्रीम कोर्ट पहुंची UP सरकार",
+  "topic": "up_govt_sc_noida_dm_nsa",
+  "at": "2026-12-16T06:37:51.686093",
   "uploaded": true
  }
 ]
