@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/cjy5x154ywewo?at_medium=RSS&at_campaign=rss",
-  "title": "चेन्नई चिड़ियाघर से भागा बाघ 4 दिन बाद भी लापता, सड़कें बंद",
-  "topic": "chennai tiger escape vandalur zoo",
-  "at": "2026-12-08T08:10:23.986609",
-  "uploaded": true
- },
- {
   "link": "https://www.bbc.com/hindi/articles/c60mdjpredgdo?at_medium=RSS&at_campaign=rss",
   "title": "स्पाइसजेट पर मंडराया बड़ा संकट: 6 दिनों के लिए रोकनी पड़ी उड़ानें",
   "topic": "spicejet_aviation_crisis",
@@ -557,6 +550,13 @@
   "title": "Sambhal Jama Masjid: संभल मस्जिद सर्वे पर सुप्रीम कोर्ट का बड़ा फैसला",
   "topic": "sambhal-masjid-survey-sc",
   "at": "2026-12-18T08:22:09.693847",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.hindustantimes.com/india-news/sc-asks-bengal-govt-to-revisit-orders-denying-welfare-benefits-to-voters-excluded-from-sir-rolls-101797586163631.html",
+  "title": "वोटर लिस्ट विवाद: सुप्रीम कोर्ट की बंगाल सरकार को सख्त नसीहत",
+  "topic": "sc-bengal-sir-welfare",
+  "at": "2026-12-18T09:38:45.189823",
   "uploaded": true
  }
 ]
