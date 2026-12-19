@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/cq5y1e0zygn0o?at_medium=RSS&at_campaign=rss",
-  "title": "अखिलेश यादव का अयोध्या दौरा, राम मंदिर में किए दर्शन",
-  "topic": "akhilesh-ayodhya-visit",
-  "at": "2026-12-09T03:07:54.501975",
-  "uploaded": true
- },
- {
   "link": "https://timesofindia.indiatimes.com/india/got-phone-back-pens-disappeared-bjp-leader-flags-security-lapse-at-pm-modis-punjab-rally/articleshow/136579619.cms",
   "title": "पीएम मोदी की रैली में सुरक्षा चूक, पूर्व डीआईजी के पेन गायब",
   "topic": "modi rally security lapse",
@@ -557,6 +550,13 @@
   "title": "World Hindu Congress: अमित शाह का घुसपैठियों और वोटर लिस्ट पर बड़ा बयान",
   "topic": "amit-shah-whc-speech",
   "at": "2026-12-19T03:09:22.511228",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.com/hindi/articles/cwvg2gdp9k81o?at_medium=RSS&at_campaign=rss",
+  "title": "मोहन भागवत के जन्म दर वाले बयान पर राजनीति तेज, विपक्ष ने पूछे सवाल",
+  "topic": "mohan-bhagwat-statement",
+  "at": "2026-12-19T04:38:11.989356",
   "uploaded": true
  }
 ]
