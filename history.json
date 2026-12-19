@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.co.uk/hindi/live/cm5y1xk7xe7pt?at_medium=RSS&at_campaign=rss",
-  "title": "रूस-यूक्रेन युद्ध: 24 घंटे में 149 बार भीषण टकराव",
-  "topic": "russia ukraine war clashes",
-  "at": "2026-12-09T11:14:35.056766",
-  "uploaded": true
- },
- {
   "link": "https://www.hindustantimes.com/india-news/mla-ravindra-singh-bhati-carries-calf-to-rajasthan-assembly-over-fodder-shortage-101796816017017.html",
   "title": "हाथ में बछड़ा लेकर राजस्थान विधानसभा पहुंचे रविंद्र भाटी",
   "topic": "ravindra-bhati-calf-assembly",
@@ -557,6 +550,13 @@
   "title": "MVA में दरार: परिसीमन बिल पर NCP से गठबंधन तोड़ेंगे उद्धव ठाकरे?",
   "topic": "mva-alliance-rift-delimitation",
   "at": "2026-12-19T11:12:17.878985",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.thehindu.com/news/national/telangana/eds-money-laundering-probe-leads-to-discovery-of-food-ancillary-units-adulterating-ghee-with-palmolein-oil/article71835052.ece",
+  "title": "Hyderabad ED Raid: घी में पाम तेल की मिलावट का बड़ा खुलासा",
+  "topic": "ed ghee raid hyderabad",
+  "at": "2026-12-19T13:07:34.871882",
   "uploaded": true
  }
 ]
