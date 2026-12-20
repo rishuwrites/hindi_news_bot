@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/cqp83l225n6po?at_medium=RSS&at_campaign=rss",
-  "title": "Khan Sir Car Accident: बिहार में ख़ान सर की गाड़ी का एक्सीडेंट, घायल",
-  "topic": "khan sir accident",
-  "at": "2026-12-10T08:07:17.680745",
-  "uploaded": true
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXJfcHkzZnNuODQzWXo4aEZxdHpCdW40b0h6Ui1LemVaaWVsMVBQUW5lRlp1YzJEYVM4UFlfMnNaNldKT19qekRxWjRCTWo0X2kzME1xcWJYaHozWTcyeTFKTTRzNThVU3h4Y1NtaGlNVkdaRzM2NFdYRXFJVXJnUTd0SkNzRGlrcTd5NE01VzRMeGdxUm9odklRNE5ndkx1X3J0SDlHR1FFUQ?oc=5",
   "title": "खान सर की गाड़ी का भीषण एक्सीडेंट, गंभीर रूप से घायल",
   "topic": "khan-sir-accident",
@@ -557,6 +550,13 @@
   "title": "खाड़ी के होटलों में अमेरिकी सैनिक? एमनेस्टी रिपोर्ट में बड़ा खुलासा",
   "topic": "amnesty-us-troops-gulf",
   "at": "2026-12-20T08:13:41.367463",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.co.uk/hindi/live/cmlywye08wpet?at_medium=RSS&at_campaign=rss",
+  "title": "BCCI Bank Account Cyber Fraud: 3.92 करोड़ की सेंध पर बोर्ड का बयान",
+  "topic": "bcci-bank-cyber-fraud",
+  "at": "2026-12-20T09:37:39.639954",
   "uploaded": true
  }
 ]
