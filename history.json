@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.co.uk/hindi/live/cknv4nq6708nt?at_medium=RSS&at_campaign=rss",
-  "title": "Haryana Nipah Virus: हरियाणा में निपाह वायरस से तीन संदिग्ध मौतें, स्वास्थ्य विभाग की एडवाइज़री जारी",
-  "topic": "nipah virus haryana",
-  "at": "2026-12-12T03:06:46.481396",
-  "uploaded": true
- },
- {
   "link": "https://timesofindia.indiatimes.com/india/vive-lamiti-pm-modis-french-touch-at-indian-diasporas-address/articleshow/136670801.cms",
   "title": "टोरंटो में पीएम मोदी का संबोधन, 70 अरब डॉलर के व्यापार का लक्ष्य",
   "topic": "pm modi toronto speech",
@@ -557,6 +550,13 @@
   "title": "विदेशी और OCI कार्डधारकों पर केंद्र सरकार का बड़ा फैसला",
   "topic": "oci-foreigners-protest-rules",
   "at": "2026-12-22T01:36:41.123974",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.com/hindi/articles/cvp88eep0weno?at_medium=RSS&at_campaign=rss",
+  "title": "बलूचिस्तान हमले पर पाकिस्तान के आरोपों पर भारत का पलटवार",
+  "topic": "india rejects pakistan allegations",
+  "at": "2026-12-22T03:08:42.388118",
   "uploaded": true
  }
 ]
