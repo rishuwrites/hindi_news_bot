@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.hindustantimes.com/india-news/shivakumar-promises-to-constitute-panel-to-examine-private-sector-job-quotas-for-kannadigas-101797234071897.html",
-  "title": "कर्नाटक: प्राइवेट नौकरियों में कन्नडिगों को आरक्षण? बनेगी कमेटी",
-  "topic": "karnataka-private-job-quota",
-  "at": "2026-12-14T08:09:53.638276",
-  "uploaded": true
- },
- {
   "link": "https://timesofindia.indiatimes.com/india/rajasthan-becomes-fifth-state-to-pass-ucc-bill-congress-walks-out-amid-stormy-assembly-debate/articleshow/136722005.cms",
   "title": "Rajasthan UCC Bill: राजस्थान में यूसीसी बिल पास, पांचवां राज्य बना",
   "topic": "rajasthan ucc bill passed",
@@ -557,6 +550,13 @@
   "title": "Canada Deportation: कनाडा की डिपोर्टेशन लिस्ट में 11,000 भारतीय शामिल",
   "topic": "canada deportation indians",
   "at": "2026-12-24T06:38:45.977495",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
+  "title": "सरकारी बैंकों में 49% FDI का प्रस्ताव, लोकसभा में बैंकिंग बिल पेश",
+  "topic": "banking_reforms_bill_fdi",
+  "at": "2026-12-24T08:08:04.519571",
   "uploaded": true
  }
 ]
