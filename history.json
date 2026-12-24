@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTY0aWdyQlhFRC1ZNDVmVkNwUzFlS0E0Tjh6eW1EckFtVjV6NnQ4ZDFEbGR0TnNfVEhrY3JLSEp6VUNrb2JmUmRtdmg1am04SEZYN3B1c3U0aGZRTHpIVlo2Rmo3a3lWRjU0MzdPMmdmOXVZVXJxeHpiRUNaX3lRczJEQkN1LVRjcFRoWlNpNjJJdjctU3BVZHltVE1kbDFMdjc3SWtFNzZYRVVfWFl4Zw?oc=5",
-  "title": "माइक्रोसॉफ्ट आउटेज से इंडिगो की उड़ानें ठप, 260+ फ्लाइट्स रद्द",
-  "topic": "indigo-microsoft-outage",
-  "at": "2026-12-14T03:08:46.592090",
-  "uploaded": true
- },
- {
   "link": "https://indianexpress.com/article/india/bengal-coal-mine-explosion-live-updates-death-toll-workes-trapped-in-paschim-bardhaman-news-suvendu-adhikari-11004644/",
   "title": "बंगाल कोयला खदान में भीषण विस्फोट: 48 मजदूर फंसे, रेस्क्यू जारी",
   "topic": "bengal-coal-mine-blast",
@@ -557,6 +550,13 @@
   "title": "दिल्ली में घने कोहरे का कहर, IGI एयरपोर्ट पर 12 उड़ानें रद्द और 140 लेट",
   "topic": "delhi airport fog disruption",
   "at": "2026-12-24T01:33:25.478566",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.hindustantimes.com/india-news/delhi-assembly-passes-tourism-bill-5-acre-sanatan-saurya-veer-smarak-planned-in-burari-101798080983936.html",
+  "title": "Delhi Tourism Bill: बुराड़ी में बनेगा 5 एकड़ का सनातन शौर्य वीर स्मारक",
+  "topic": "delhi_tourism_bill_smarak",
+  "at": "2026-12-24T03:09:07.866951",
   "uploaded": true
  }
 ]
