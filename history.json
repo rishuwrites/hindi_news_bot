@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.thehindu.com/news/national/chhattisgarh/four-firs-registered-over-violence-during-tribal-protest-vandalism-at-chhattisgarh-assembly/article71825466.ece",
-  "title": "छत्तीसगढ़ विधानसभा तोड़फोड़ मामला: पुलिस ने दर्ज की चार एफआईआर",
-  "topic": "chhattisgarh-assembly-violence",
-  "at": "2026-12-17T03:07:34.808303",
-  "uploaded": true
- },
- {
   "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-11-2027/article71821921.ece",
   "title": "दिल्ली दंगा मामला: सुप्रीम कोर्ट 11 जनवरी को सुनेगा जमानत याचिका",
   "topic": "sc-umar-khalid-bail",
@@ -557,6 +550,13 @@
   "title": "AI से याचिका बनवाना वकील को पड़ा भारी, हाईकोर्ट ने लगाया जुर्माना",
   "topic": "ai-generated-plea-hc-fine",
   "at": "2026-12-27T01:33:33.755424",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.hindustantimes.com/india-news/9-pilgrims-including-2-children-killed-in-suv-crash-on-bengaluru-mysuru-highway-101798337931074.html",
+  "title": "बेंगलुरु-मैसूर हाईवे पर एसयूवी दुर्घटना में दो बच्चों समेत 9 लोगों की मौत",
+  "topic": "bengaluru mysuru highway accident",
+  "at": "2026-12-27T03:07:33.552808",
   "uploaded": true
  }
 ]
