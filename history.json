@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/cqgklvlzd044o?at_medium=RSS&at_campaign=rss",
-  "title": "बिना घरेलू मैच खेले सिद्धार्थ जून बने सबसे महंगे अनकैप्ड खिलाड़ी",
-  "topic": "siddharth-june-ipl-auction",
-  "at": "2026-12-17T01:36:19.805730",
-  "uploaded": true
- },
- {
   "link": "https://www.thehindu.com/news/national/chhattisgarh/four-firs-registered-over-violence-during-tribal-protest-vandalism-at-chhattisgarh-assembly/article71825466.ece",
   "title": "छत्तीसगढ़ विधानसभा तोड़फोड़ मामला: पुलिस ने दर्ज की चार एफआईआर",
   "topic": "chhattisgarh-assembly-violence",
@@ -557,6 +550,13 @@
   "title": "Chandigarh MC Election Results: बीजेपी गठबंधन की बड़ी जीत",
   "topic": "chandigarh mc election results",
   "at": "2026-12-26T13:03:55.898289",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.hindustantimes.com/india-news/prompts-visible-dates-mismatch-hc-fines-lawyer-10-000-for-plea-generated-by-ai-101798334157252.html",
+  "title": "AI से याचिका बनवाना वकील को पड़ा भारी, हाईकोर्ट ने लगाया जुर्माना",
+  "topic": "ai-generated-plea-hc-fine",
+  "at": "2026-12-27T01:33:33.755424",
   "uploaded": true
  }
 ]
