@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.co.uk/hindi/live/cqdr11pj0473t?at_medium=RSS&at_campaign=rss",
-  "title": "Sambhal Jama Masjid: संभल मस्जिद सर्वे पर सुप्रीम कोर्ट का बड़ा फैसला",
-  "topic": "sambhal-masjid-survey-sc",
-  "at": "2026-12-18T08:22:09.693847",
-  "uploaded": true
- },
- {
   "link": "https://www.hindustantimes.com/india-news/sc-asks-bengal-govt-to-revisit-orders-denying-welfare-benefits-to-voters-excluded-from-sir-rolls-101797586163631.html",
   "title": "वोटर लिस्ट विवाद: सुप्रीम कोर्ट की बंगाल सरकार को सख्त नसीहत",
   "topic": "sc-bengal-sir-welfare",
@@ -557,6 +550,13 @@
   "title": "Sheikh Hasina Petrapole Border: वतन वापसी पर अड़ीं शेख हसीना",
   "topic": "sheikh-hasina-petrapole-border",
   "at": "2026-12-28T06:33:33.280466",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.com/hindi/articles/c6lyy795yxvzo?at_medium=RSS&at_campaign=rss",
+  "title": "अमेरिका का क्यूबा पर बड़ा हमला: हवाना में सैन्य ठिकाने तबाह",
+  "topic": "us strike cuba",
+  "at": "2026-12-28T08:11:52.113679",
   "uploaded": true
  }
 ]
