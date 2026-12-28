@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://timesofindia.indiatimes.com/india/ed-raids-residences-of-several-aap-leaders-in-punjab-party-claims-political-vendetta-ahead-of-2027-polls/articleshow/136838891.cms",
-  "title": "Punjab ED Raids: पंजाब में आप नेताओं के ठिकानों पर ED की छापेमारी",
-  "topic": "ed-raids-punjab-aap",
-  "at": "2026-12-18T04:43:56.397849",
-  "uploaded": true
- },
- {
   "link": "https://www.thehindu.com/news/national/punjab/unidentified-men-open-fire-at-singer-guru-randhawas-residence-in-punjabs-gurdaspur/article71830045.ece",
   "title": "Guru Randhawa Firing: पंजाब में गायक गुरु रंधावा के घर पर गोलीबारी",
   "topic": "guru-randhawa-house-firing",
@@ -557,6 +550,13 @@
   "title": "शेख़ हसीना की वतन वापसी से पहले बांग्लादेश बॉर्डर पर तनाव और गोलीबारी",
   "topic": "sheikh-hasina-return-bangladesh",
   "at": "2026-12-28T03:06:56.796311",
+  "uploaded": true
+ },
+ {
+  "link": "https://indianexpress.com/article/india/ai-driven-cyberattacks-hit-indian-banks-axis-bank-saraswat-co-operative-report-fresh-threats-11023513/",
+  "title": "भारतीय बैंकों पर एआई साइबर हमला, एक्सिस और सारस्वत बैंक निशाने पर",
+  "topic": "ai cyberattacks indian banks",
+  "at": "2026-12-28T04:45:02.952322",
   "uploaded": true
  }
 ]
