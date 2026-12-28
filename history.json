@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.thehindu.com/news/national/punjab/unidentified-men-open-fire-at-singer-guru-randhawas-residence-in-punjabs-gurdaspur/article71830045.ece",
-  "title": "Guru Randhawa Firing: पंजाब में गायक गुरु रंधावा के घर पर गोलीबारी",
-  "topic": "guru-randhawa-house-firing",
-  "at": "2026-12-18T06:35:54.147754",
-  "uploaded": true
- },
- {
   "link": "https://www.bbc.co.uk/hindi/live/cqdr11pj0473t?at_medium=RSS&at_campaign=rss",
   "title": "Sambhal Jama Masjid: संभल मस्जिद सर्वे पर सुप्रीम कोर्ट का बड़ा फैसला",
   "topic": "sambhal-masjid-survey-sc",
@@ -557,6 +550,13 @@
   "title": "भारतीय बैंकों पर एआई साइबर हमला, एक्सिस और सारस्वत बैंक निशाने पर",
   "topic": "ai cyberattacks indian banks",
   "at": "2026-12-28T04:45:02.952322",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.com/hindi/articles/cq200g8mrz64o?at_medium=RSS&at_campaign=rss",
+  "title": "Sheikh Hasina Petrapole Border: वतन वापसी पर अड़ीं शेख हसीना",
+  "topic": "sheikh-hasina-petrapole-border",
+  "at": "2026-12-28T06:33:33.280466",
   "uploaded": true
  }
 ]
