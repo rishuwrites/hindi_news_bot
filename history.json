@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.com/hindi/articles/c8lyddk6pz6go?at_medium=RSS&at_campaign=rss",
-  "title": "Epstein Files पर Donald Trump को बड़ा झटका, संसद ने पलटा वीटो",
-  "topic": "epstein-files-trump-veto",
-  "at": "2026-12-18T03:09:40.434067",
-  "uploaded": true
- },
- {
   "link": "https://timesofindia.indiatimes.com/india/ed-raids-residences-of-several-aap-leaders-in-punjab-party-claims-political-vendetta-ahead-of-2027-polls/articleshow/136838891.cms",
   "title": "Punjab ED Raids: पंजाब में आप नेताओं के ठिकानों पर ED की छापेमारी",
   "topic": "ed-raids-punjab-aap",
@@ -557,6 +550,13 @@
   "title": "कोलकाता पहुंचीं शेख हसीना, बांग्लादेश बॉर्डर पर बढ़ी सुरक्षा",
   "topic": "sheikh-hasina-bangladesh-return",
   "at": "2026-12-28T01:33:14.475853",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.co.uk/hindi/live/c38xxqdv5pg7t?at_medium=RSS&at_campaign=rss",
+  "title": "शेख़ हसीना की वतन वापसी से पहले बांग्लादेश बॉर्डर पर तनाव और गोलीबारी",
+  "topic": "sheikh-hasina-return-bangladesh",
+  "at": "2026-12-28T03:06:56.796311",
   "uploaded": true
  }
 ]
