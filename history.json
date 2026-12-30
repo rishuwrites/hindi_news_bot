@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KWER6SkRLUUxoYWFwUlA5d2NrQzBtY2RiUTVPZ1FmZnNaNlhoWnR6TGFnb1Z5UG1OOWpPeldpOVBlNEZjSWhJYjM3MXM5b0ZRTy1VdExJWQ?oc=5",
-  "title": "सूरत के फर्नीचर गोदाम में भीषण आग, नौ मजदूरों की दर्दनाक मौत",
-  "topic": "surat furniture warehouse fire",
-  "at": "2026-12-20T06:34:04.771070",
-  "uploaded": true
- },
- {
   "link": "https://www.bbc.com/hindi/articles/cwj3355ep844o?at_medium=RSS&at_campaign=rss",
   "title": "खाड़ी के होटलों में अमेरिकी सैनिक? एमनेस्टी रिपोर्ट में बड़ा खुलासा",
   "topic": "amnesty-us-troops-gulf",
@@ -557,6 +550,13 @@
   "title": "डिजिटल जनगणना 2027: तकनीकी समस्याओं को दूर कर रही सरकार",
   "topic": "digital census technical issues",
   "at": "2026-12-30T04:40:04.620943",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.com/hindi/articles/cm4gg0vdxyrgo?at_medium=RSS&at_campaign=rss",
+  "title": "UN Security Council में अमेरिका-क्यूबा पर भिड़े रूस और चीन",
+  "topic": "unsc-cuba-us-clash",
+  "at": "2026-12-30T06:35:30.888133",
   "uploaded": true
  }
 ]
