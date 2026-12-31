@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMGV5V0swX3QzM2FmektQUDZUV1ZKU2YxQnVIZXZXU1BaTGx6cnRJbHkySTBlaEpZMnlWeS1wbkFxRFRNczIwb2RUa19tZjdXOGFhTF9LUWNpRUt5cnd3Wlp5WHNVdWstNm54MHliZ2M1SXg0amtPYWN4S2lJNWRsNUswN1VpRm9Wd1lJbnlaVzJZZ1N3NUFPNVAzZUdQLU9PbmswNzZ2Z3BweHNGYXZjVmdESTc1Slp6SFdLUUtJdnVHSlNZNlhwYmtWUnlGUDJ5OTN6VW5oenM0LWc?oc=5",
-  "title": "दिल्ली के संगम विहार में बेकाबू डीटीसी बस का कहर, छह की मौत",
-  "topic": "delhi-dtc-bus-accident",
-  "at": "2026-12-21T13:01:04.479659",
-  "uploaded": true
- },
- {
   "link": "https://indianexpress.com/article/india/no-protests-against-state-no-strikes-rules-tightened-for-foreigners-ocis-11015683/",
   "title": "विदेशी और OCI कार्डधारकों पर केंद्र सरकार का बड़ा फैसला",
   "topic": "oci-foreigners-protest-rules",
@@ -557,6 +550,13 @@
   "title": "India-UK Trade Pact: 1 जनवरी से कई उत्पादों पर घटेगा आयात शुल्क",
   "topic": "uk trade pact tariffs cut",
   "at": "2026-12-31T11:12:55.166821",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.bbc.co.uk/hindi/live/cmjeeww1y8n8t?at_medium=RSS&at_campaign=rss",
+  "title": "ICICI Bank की डिजिटल सेवाएं ठप: ऐप लॉगिन और ट्रांसफर में आई दिक्कत",
+  "topic": "icici bank digital services down",
+  "at": "2026-12-31T13:04:24.613073",
   "uploaded": true
  }
 ]
