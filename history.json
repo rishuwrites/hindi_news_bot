@@ -1,12 +1,5 @@
 [
  {
-  "link": "https://www.bbc.co.uk/hindi/live/cvwyy58kk27dt?at_medium=RSS&at_campaign=rss",
-  "title": "अखिलेश यादव और प्रियंका गांधी की दिल्ली में अहम मुलाक़ात, क्या बोले नेता?",
-  "topic": "akhilesh-priyanka-delhi-meeting",
-  "at": "2026-12-21T11:18:35.792074",
-  "uploaded": true
- },
- {
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMGV5V0swX3QzM2FmektQUDZUV1ZKU2YxQnVIZXZXU1BaTGx6cnRJbHkySTBlaEpZMnlWeS1wbkFxRFRNczIwb2RUa19tZjdXOGFhTF9LUWNpRUt5cnd3Wlp5WHNVdWstNm54MHliZ2M1SXg0amtPYWN4S2lJNWRsNUswN1VpRm9Wd1lJbnlaVzJZZ1N3NUFPNVAzZUdQLU9PbmswNzZ2Z3BweHNGYXZjVmdESTc1Slp6SFdLUUtJdnVHSlNZNlhwYmtWUnlGUDJ5OTN6VW5oenM0LWc?oc=5",
   "title": "दिल्ली के संगम विहार में बेकाबू डीटीसी बस का कहर, छह की मौत",
   "topic": "delhi-dtc-bus-accident",
@@ -557,6 +550,13 @@
   "title": "जम्मू-कश्मीर के गुरेज़ में भीषण हिमस्खलन, 60 लोगों की मौत की आशंका",
   "topic": "jmu-kashmir-gurez-avalanche",
   "at": "2026-12-31T09:39:17.909920",
+  "uploaded": true
+ },
+ {
+  "link": "https://www.hindustantimes.com/india-news/india-notifies-2nd-phase-of-uk-trade-pact-concessions-from-jan-1-cuts-tariffs-on-whisky-beer-gin-101798713879625.html",
+  "title": "India-UK Trade Pact: 1 जनवरी से कई उत्पादों पर घटेगा आयात शुल्क",
+  "topic": "uk trade pact tariffs cut",
+  "at": "2026-12-31T11:12:55.166821",
   "uploaded": true
  }
 ]
